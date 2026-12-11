@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>سياسة الخصوصية | Neon Brick Breaker</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #080b18;
+      --panel: #10182b;
+      --ink: #eef6ff;
+      --muted: #a7b4ca;
+      --cyan: #38f3ff;
+      --line: #263750;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: clamp(18px, 5vw, 48px);
+      background: radial-gradient(ellipse at top, #14233c 0, var(--background) 58%);
+      color: var(--ink);
+      font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+    main {
+      width: min(100%, 760px);
+      padding: clamp(24px, 6vw, 52px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: color-mix(in srgb, var(--panel) 94%, transparent);
+      box-shadow: 0 24px 80px #0006;
+    }
+    .brand { margin: 0 0 8px; color: var(--cyan); font-weight: 750; letter-spacing: .03em; }
+    h1 { margin: 0; font-size: clamp(1.8rem, 6vw, 2.8rem); line-height: 1.25; }
+    .intro { margin: 12px 0 28px; color: var(--muted); }
+    .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    a {
+      display: grid;
+      gap: 4px;
+      min-height: 100px;
+      align-content: center;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: #0b1222;
+      color: var(--ink);
+      text-decoration: none;
+      transition: border-color .15s ease, transform .15s ease, background .15s ease;
+    }
+    a:hover, a:focus-visible { border-color: var(--cyan); background: #101d30; }
+    a:hover { transform: translateY(-2px); }
+    a:focus-visible { outline: 3px solid #38f3ff66; outline-offset: 3px; }
+    .language { color: var(--cyan); font-size: 1.2rem; font-weight: 700; }
+    .hint { color: var(--muted); font-size: .92rem; }
+    @media (max-width: 520px) {
+      .choices { grid-template-columns: 1fr; }
+      a { min-height: 82px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main aria-labelledby="page-title">
+    <p class="brand" lang="en" dir="ltr">Neon Brick Breaker</p>
+    <h1 id="page-title">سياسة الخصوصية</h1>
+    <p class="intro">اختر اللغة لعرض سياسة الخصوصية.</p>
+    <nav class="choices" aria-label="اختيار اللغة">
+      <a href="privacy-policy-ar.html" lang="ar" dir="rtl">
+        <span class="language">العربية</span>
+        <span class="hint">عرض سياسة الخصوصية باللغة العربية</span>
+      </a>
+      <a href="privacy-policy-en.html" lang="en" dir="ltr">
+        <span class="language">English</span>
+        <span class="hint">View the privacy policy in English</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
